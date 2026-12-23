@@ -1,0 +1,15 @@
+.build/
+.swiftpm/
+dist/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.store
+*.store-*
+*.sqlite
+*.sqlite-*
+*.sadhane
+*.lifeprogress
+.env
+.env.*

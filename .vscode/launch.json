@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "name": "Debug Sadhane",
+            "target": "Sadhane",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Sadhane"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "name": "Release Sadhane",
+            "target": "Sadhane",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Sadhane"
+        }
+    ]
+}
